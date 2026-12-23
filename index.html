@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Virtual Room with A-Frame</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://aframe.io/releases/1.8.0/aframe.min.js"></script>
+</head>
+<body>
+  <div class="hint" dir="rtl">اسحب بالماوس للنظر، واستخدم W A S D للحركة</div>
+
+  <a-scene background="color: #D9E8F0">
+    <a-camera position="0 1.6 0" look-controls wasd-controls="acceleration: 18"></a-camera>
+  </a-scene>
+
+  <script src="script.js"></script>
+</body>
+</html>
